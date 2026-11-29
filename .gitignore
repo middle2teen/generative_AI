@@ -1,0 +1,30 @@
+# Local data, weights and generated artifacts
+/data/
+/checkpoints/
+/outputs/
+/report_images/
+/EXPERIMENT_REPORT.md
+/configs/*.local.yaml
+*.pt
+*.pth
+*.bin
+*.safetensors
+
+# Python and packaging artifacts
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.ipynb_checkpoints/
+build/
+dist/
+.venv/
+venv/
+
+# Machine-specific settings and credentials
+.env
+.env.*
+.aws/
+.codex/
+.agents/
+.DS_Store

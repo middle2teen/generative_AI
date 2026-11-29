@@ -1,0 +1,30 @@
+model:
+  base_model: ./checkpoints/sdxl
+  vae: ./checkpoints/vae
+  controlnet: ./checkpoints/controlnet
+  image_encoder: ./checkpoints/IP-Adapter/sdxl_models/image_encoder
+  adapter_checkpoint: ./checkpoints/CSGO/csgo_4_32.bin
+data:
+  train_manifest: ./data/style-transfer-dataset/manifests/train.jsonl
+  captions: ./data/style-transfer-dataset/captions.json
+  resolution: 512
+  random_flip: true
+  num_workers: 4
+training:
+  output_dir: ./outputs/baseline_projection
+  trainable_scope: projections
+  seed: 42
+  train_batch_size: 1
+  gradient_accumulation_steps: 4
+  max_train_steps: 5000
+  learning_rate: 5.0e-05
+  weight_decay: 0.01
+  warmup_steps: 100
+  max_grad_norm: 1.0
+  text_drop_rate: 0.15
+  content_drop_rate: 0.15
+  style_drop_rate: 0.15
+  controlnet_conditioning_scale: 1.0
+  gradient_checkpointing: true
+  log_steps: 10
+  checkpointing_steps: 500

@@ -1,0 +1,18 @@
+# Install PyTorch CUDA 12.1 wheels as described in README before this file.
+torch==2.1.0
+torchvision==0.16.0
+torchaudio==2.1.0
+numpy==1.26.4
+Pillow==10.4.0
+diffusers==0.25.1
+transformers==4.45.2
+huggingface-hub==0.24.6
+peft==0.13.2
+accelerate==1.15.0
+safetensors==0.8.0
+einops==0.8.2
+omegaconf==2.4.0
+lpips==0.1.4
+ftfy==6.3.1
+regex==2026.9.29
+tqdm==4.70.1
